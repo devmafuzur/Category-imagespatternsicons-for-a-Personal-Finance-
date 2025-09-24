@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PUFFFER - Personal Finance Advisor</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#4ECDC4',
+secondary: '#FFD93D'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+}
+}
+}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+
+@keyframes fadeInUp {
+from {
+opacity: 0;
+transform: translateY(30px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@keyframes fadeInLeft {
+from {
+opacity: 0;
+transform: translateX(-30px);
+}
+to {
+opacity: 1;
+transform: translateX(0);
+}
+}
+
+@keyframes fadeInRight {
+from {
+opacity: 0;
+transform: translateX(30px);
+}
+to {
+opacity: 1;
+transform: translateX(0);
+}
+}
+
+@keyframes float {
+0%, 100% {
+transform: translateY(0px);
+}
+50% {
+transform: translateY(-10px);
+}
+}
+
+@keyframes pulse {
+0%, 100% {
+transform: scale(1);
+}
+50% {
+transform: scale(1.05);
+}
+}
+
+.animate-fade-in-up {
+animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-fade-in-left {
+animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.animate-fade-in-right {
+animation: fadeInRight 0.8s ease-out forwards;
+}
+
+.animate-float {
+animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-gentle {
+animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-delay-200 {
+animation-delay: 0.2s;
+}
+
+.animate-delay-400 {
+animation-delay: 0.4s;
+}
+
+.animate-delay-600 {
+animation-delay: 0.6s;
+}
+
+.animate-delay-800 {
+animation-delay: 0.8s;
+}
+
+.opacity-0 {
+opacity: 0;
+}
+
+.transition-all {
+transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+transform: translateY(-5px);
+}
+
+.hover-scale:hover {
+transform: scale(1.02);
+}
+</style>
+</head>
+<body class="bg-white">
+<header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center space-x-8">
+<div class="text-2xl font-['Pacifico'] text-gray-900">PUFFFER</div>
+<nav class="hidden md:flex space-x-8">
+<a href="#" class="text-gray-700 hover:text-gray-900 text-sm font-medium">Mortgages/Loans</a>
+<a href="#" class="text-gray-700 hover:text-gray-900 text-sm font-medium">Categories</a>
+<a href="#" class="text-gray-700 hover:text-gray-900 text-sm font-medium">News</a>
+</nav>
+</div>
+<div class="flex items-center space-x-4">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-search-line text-gray-600"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-notification-line text-gray-600"></i>
+</div>
+<div class="text-sm text-gray-700">Profile</div>
+<button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium whitespace-nowrap transition-all hover:bg-teal-500 hover:shadow-lg hover-lift">Get Started</button>
+</div>
+</div>
+</div>
+</header>
+<section class="relative min-h-screen bg-white overflow-hidden" style="background-image: url('https://readdy.ai/api/search-image?query=modern%20financial%20technology%20workspace%20with%20soft%20mint%20green%20geometric%20shapes%20floating%20in%20clean%20white%20space%20minimalist%20design%20with%20subtle%20shadows%20and%20professional%20atmosphere%20perfect%20lighting%20contemporary%20style&width=1920&height=1080&seq=hero-bg&orientation=landscape'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-white bg-opacity-90"></div>
+<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+<div class="w-full flex items-center min-h-[600px]">
+<div class="w-1/2 pr-12">
+<h1 class="text-5xl font-bold text-gray-900 leading-tight mb-6 opacity-0 animate-fade-in-left">
+BECOME<br>
+<span class="text-primary">YOUR OWN</span><br>
+FINANCIAL ADVISOR
+</h1>
+<p class="text-lg text-gray-600 mb-8 leading-relaxed opacity-0 animate-fade-in-left animate-delay-200">
+Everything personal finance - expenses, retirement and compound interest. Learn to live and invest.
+</p>
+<p class="text-base text-gray-600 mb-8 opacity-0 animate-fade-in-left animate-delay-400">
+Sign-up to our newsletter and manage your money with confidence.
+</p>
+<div class="flex space-x-4 mb-8 opacity-0 animate-fade-in-left animate-delay-600">
+<input type="email" placeholder="Get email address" class="flex-1 px-4 py-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+<button class="bg-secondary text-gray-900 px-8 py-3 !rounded-button font-medium text-sm whitespace-nowrap transition-all hover:bg-yellow-400 hover:shadow-lg hover-lift">Get Started Now</button>
+</div>
+<p class="text-sm text-gray-500 opacity-0 animate-fade-in-left animate-delay-800">
+Get tips and information to help you manage your money better.
+</p>
+<div class="mt-8 flex items-center space-x-2 opacity-0 animate-fade-in-left animate-delay-800">
+<span class="text-sm text-gray-600">Join 1000s of happy readers</span>
+<div class="flex space-x-1">
+<i class="ri-star-fill text-yellow-400 text-sm animate-pulse-gentle"></i>
+<i class="ri-star-fill text-yellow-400 text-sm animate-pulse-gentle animate-delay-200"></i>
+<i class="ri-star-fill text-yellow-400 text-sm animate-pulse-gentle animate-delay-400"></i>
+<i class="ri-star-fill text-yellow-400 text-sm animate-pulse-gentle animate-delay-600"></i>
+<i class="ri-star-fill text-yellow-400 text-sm animate-pulse-gentle animate-delay-800"></i>
+</div>
+</div>
+</div>
+<div class="w-1/2 flex justify-center">
+<div class="relative opacity-0 animate-fade-in-right animate-delay-400">
+<img src="https://readdy.ai/api/search-image?query=modern%20smartphone%20mockup%20showing%20digital%20wallet%20interface%20with%20balance%20display%20clean%20minimal%20design%20floating%20in%20space%20with%20soft%20mint%20green%20geometric%20shapes%20and%20financial%20icons%20professional%20product%20photography%20white%20background&width=400&height=600&seq=phone-hero&orientation=portrait" alt="Financial App Interface" class="w-80 h-auto object-contain animate-float">
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl font-bold text-center text-gray-900 mb-16 opacity-0 animate-fade-in-up">Start your journey today</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="text-center opacity-0 animate-fade-in-up animate-delay-200">
+<div class="w-20 h-20 mx-auto mb-6 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center transition-all hover:bg-primary hover:bg-opacity-20 hover-scale">
+<img src="https://readdy.ai/api/search-image?query=clean%20minimal%20document%20icon%20illustration%20with%20checkmarks%20and%20lines%20representing%20getting%20started%20guide%20soft%20mint%20green%20accents%20white%20background%20modern%20flat%20design&width=80&height=80&seq=getting-started&orientation=squarish" alt="Getting Started" class="w-12 h-12 object-contain">
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Use the Getting Started flow to work out where you stand</h3>
+</div>
+<div class="text-center opacity-0 animate-fade-in-up animate-delay-400">
+<div class="w-20 h-20 mx-auto mb-6 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center transition-all hover:bg-primary hover:bg-opacity-20 hover-scale">
+<img src="https://readdy.ai/api/search-image?query=modern%20calculator%20icon%20with%20financial%20symbols%20and%20charts%20representing%20financial%20mastery%20soft%20mint%20green%20color%20scheme%20clean%20minimalist%20design%20white%20background&width=80&height=80&seq=master-finance&orientation=squarish" alt="Master Finances" class="w-12 h-12 object-contain">
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Master your finances with our clear and practical guides</h3>
+</div>
+<div class="text-center opacity-0 animate-fade-in-up animate-delay-600">
+<div class="w-20 h-20 mx-auto mb-6 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center transition-all hover:bg-primary hover:bg-opacity-20 hover-scale">
+<img src="https://readdy.ai/api/search-image?query=notification%20bell%20icon%20with%20news%20symbols%20and%20information%20updates%20representing%20financial%20news%20alerts%20soft%20mint%20green%20design%20modern%20clean%20style%20white%20background&width=80&height=80&seq=finance-news&orientation=squarish" alt="Finance News" class="w-12 h-12 object-contain">
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Get the latest personal finance news that actually matters</h3>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-2xl font-bold text-gray-900 mb-12">Browse by category</h2>
+<div class="grid md:grid-cols-4 gap-6">
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all hover-lift cursor-pointer">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-semibold text-gray-900">Budgeting</h3>
+<span class="bg-primary text-white text-xs px-2 py-1 rounded-full animate-pulse-gentle">2</span>
+</div>
+<p class="text-sm text-gray-600 mb-4">Effective ways to track and manage your monthly spending and savings.</p>
+<img src="https://readdy.ai/api/search-image?query=budgeting%20concept%20with%20calculator%20coins%20and%20financial%20planning%20documents%20soft%20mint%20green%20color%20palette%20clean%20modern%20style%20white%20background%20professional%20photography&width=300&height=200&seq=budgeting-cat&orientation=landscape" alt="Budgeting" class="w-full h-32 object-cover rounded-lg transition-all hover-scale">
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all hover-lift cursor-pointer">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-semibold text-gray-900">Insurance</h3>
+<span class="bg-primary text-white text-xs px-2 py-1 rounded-full animate-pulse-gentle">2</span>
+</div>
+<p class="text-sm text-gray-600 mb-4">Understand and find the best insurance options for your needs.</p>
+<img src="https://readdy.ai/api/search-image?query=insurance%20protection%20concept%20with%20umbrella%20shield%20and%20safety%20symbols%20soft%20mint%20green%20accents%20modern%20clean%20design%20white%20background%20professional%20style&width=300&height=200&seq=insurance-cat&orientation=landscape" alt="Insurance" class="w-full h-32 object-cover rounded-lg transition-all hover-scale">
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all hover-lift cursor-pointer">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-semibold text-gray-900">Saving</h3>
+<span class="bg-primary text-white text-xs px-2 py-1 rounded-full animate-pulse-gentle">2</span>
+</div>
+<p class="text-sm text-gray-600 mb-4">Build smart savings for short and long-term financial goals.</p>
+<img src="https://readdy.ai/api/search-image?query=savings%20concept%20with%20piggy%20bank%20coins%20and%20growth%20charts%20soft%20mint%20green%20color%20scheme%20modern%20minimalist%20design%20white%20background%20clean%20photography&width=300&height=200&seq=saving-cat&orientation=landscape" alt="Saving" class="w-full h-32 object-cover rounded-lg transition-all hover-scale">
+</div>
+<div class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-all hover-lift cursor-pointer">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-semibold text-gray-900">Investing</h3>
+<span class="bg-primary text-white text-xs px-2 py-1 rounded-full animate-pulse-gentle">6</span>
+</div>
+<p class="text-sm text-gray-600 mb-4">Understand investing and grow your wealth over time.</p>
+<img src="https://readdy.ai/api/search-image?query=investment%20growth%20concept%20with%20upward%20trending%20charts%20stocks%20and%20financial%20graphs%20soft%20mint%20green%20highlights%20modern%20professional%20style%20white%20background&width=300&height=200&seq=investing-cat&orientation=landscape" alt="Investing" class="w-full h-32 object-cover rounded-lg transition-all hover-scale">
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-2xl font-bold text-gray-900 mb-12">Popular</h2>
+<div class="grid md:grid-cols-4 gap-6">
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all hover-lift cursor-pointer">
+<img src="https://readdy.ai/api/search-image?query=financial%20planning%20workspace%20with%20documents%20calculator%20and%20coffee%20cup%20soft%20natural%20lighting%20clean%20modern%20style%20white%20background%20professional%20photography&width=300&height=200&seq=popular-1&orientation=landscape" alt="Article" class="w-full h-40 object-cover transition-all hover-scale">
+<div class="p-6">
+<h3 class="font-semibold text-gray-900 text-sm mb-2">Sit Ligula Metus Sem. Eget Elementum Amet Tellus.</h3>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=retirement%20planning%20concept%20with%20pension%20documents%20and%20financial%20charts%20soft%20lighting%20modern%20clean%20design%20white%20background%20professional%20style&width=300&height=200&seq=popular-2&orientation=landscape" alt="Article" class="w-full h-40 object-cover">
+<div class="p-6">
+<h3 class="font-semibold text-gray-900 text-sm mb-2">A Fretibum Enim Dolor Donec Ut Venenatis Cursus.</h3>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=investment%20portfolio%20analysis%20with%20charts%20graphs%20and%20financial%20reports%20modern%20office%20setting%20clean%20professional%20style%20white%20background&width=300&height=200&seq=popular-3&orientation=landscape" alt="Article" class="w-full h-40 object-cover">
+<div class="p-6">
+<h3 class="font-semibold text-gray-900 text-sm mb-2">Posuere Nulla Ut Sit Etiam Socils Nisl Porta.</h3>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=personal%20finance%20education%20with%20books%20laptop%20and%20financial%20planning%20materials%20soft%20natural%20lighting%20modern%20clean%20style%20white%20background&width=300&height=200&seq=popular-4&orientation=landscape" alt="Article" class="w-full h-40 object-cover">
+<div class="p-6">
+<h3 class="font-semibold text-gray-900 text-sm mb-2">Bibendum Amet Posuere Etiam.</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-2xl font-bold text-gray-900 mb-12">Latest</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=modern%20financial%20technology%20workspace%20with%20laptop%20showing%20investment%20dashboard%20clean%20professional%20environment%20soft%20lighting%20white%20background%20contemporary%20style&width=400&height=250&seq=latest-1&orientation=landscape" alt="Article" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="flex space-x-2 mb-3">
+<span class="bg-primary text-white text-xs px-2 py-1 rounded">SAVINGS</span>
+<span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded">POPULAR</span>
+</div>
+<h3 class="text-lg font-semibold text-gray-900 mb-3">Sit Ligula Metus Sem. Eget Elementum Amet Tellus</h3>
+<div class="flex items-center text-sm text-gray-500">
+<span>By PUFFFER</span>
+</div>
+</div>
+</article>
+<article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=financial%20planning%20meeting%20with%20documents%20charts%20and%20calculator%20on%20modern%20desk%20professional%20business%20environment%20clean%20lighting%20white%20background&width=400&height=250&seq=latest-2&orientation=landscape" alt="Article" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="flex space-x-2 mb-3">
+<span class="bg-primary text-white text-xs px-2 py-1 rounded">INVESTING</span>
+<span class="bg-gray-100 text-gray-700 text-xs px-2 py-1 rounded">BEGINNER</span>
+</div>
+<h3 class="text-lg font-semibold text-gray-900 mb-3">Bibendum Amet Posuere Etiam</h3>
+<div class="flex items-center text-sm text-gray-500">
+<span>By PUFFFER</span>
+</div>
+</div>
+</article>
+<article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=budgeting%20and%20expense%20tracking%20with%20receipts%20calculator%20and%20financial%20planning%20notebook%20organized%20desk%20setup%20modern%20clean%20style%20white%20background&width=400&height=250&seq=latest-3&orientation=landscape" alt="Article" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="flex space-x-2 mb-3">
+<span class="bg-primary text-white text-xs px-2 py-1 rounded">NEWS</span>
+</div>
+<h3 class="text-lg font-semibold text-gray-900 mb-3">Dictum Dapibus Nam Massa Vari Tempus</h3>
+<div class="flex items-center text-sm text-gray-500">
+<span>By PUFFFER</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-900 text-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-md">
+<h2 class="text-2xl font-bold mb-4">Sign-up to our newsletter</h2>
+<p class="text-gray-300 mb-8">Get the latest on wealth building, smart spending and personal finance to help you achieve your money goals.</p>
+<div class="flex space-x-4">
+<input type="email" placeholder="Your email address" class="flex-1 px-4 py-3 bg-white text-gray-900 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+<button class="bg-primary text-white px-6 py-3 !rounded-button font-medium text-sm whitespace-nowrap transition-all hover:bg-teal-500 hover:shadow-lg hover-lift">Subscribe</button>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-black text-white py-12">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-4 gap-8">
+<div>
+<div class="text-2xl font-['Pacifico'] mb-4">PUFFFER</div>
+<p class="text-gray-400 text-sm">© PUFFFER Ltd. 2025</p>
+</div>
+<div>
+<h3 class="font-semibold mb-4">Get Help</h3>
+<ul class="space-y-2 text-sm text-gray-400">
+<li><a href="#" class="hover:text-white">Help Centre</a></li>
+<li><a href="#" class="hover:text-white">Contact Us</a></li>
+<li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold mb-4">About Us</h3>
+<ul class="space-y-2 text-sm text-gray-400">
+<li><a href="#" class="hover:text-white">Our Story</a></li>
+<li><a href="#" class="hover:text-white">Careers</a></li>
+<li><a href="#" class="hover:text-white">Press</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold mb-4">Terms</h3>
+<ul class="space-y-2 text-sm text-gray-400">
+<li><a href="#" class="hover:text-white">Terms of Service</a></li>
+<li><a href="#" class="hover:text-white">Cookie Policy</a></li>
+</ul>
+<div class="flex space-x-4 mt-6">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-twitter-line text-gray-400 hover:text-white cursor-pointer"></i>
+</div>
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-facebook-line text-gray-400 hover:text-white cursor-pointer"></i>
+</div>
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-instagram-line text-gray-400 hover:text-white cursor-pointer"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<script id="newsletter-form">
+document.addEventListener('DOMContentLoaded', function() {
+const newsletterForms = document.querySelectorAll('input[type="email"]');
+const subscribeButtons = document.querySelectorAll('button');
+subscribeButtons.forEach(button => {
+if (button.textContent.includes('Subscribe') || button.textContent.includes('Get Started')) {
+button.addEventListener('click', function(e) {
+e.preventDefault();
+const form = this.closest('div, section');
+const emailInput = form.querySelector('input[type="email"]');
+if (emailInput && emailInput.value) {
+alert('Thank you for subscribing!');
+emailInput.value = '';
+}
+});
+}
+});
+});
+</script>
+<script id="smooth-scroll">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const target = document.querySelector(this.getAttribute('href'));
+if (target) {
+target.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+}
+});
+});
+});
+</script>
+<script id="mobile-menu">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuButton = document.createElement('button');
+mobileMenuButton.className = 'md:hidden w-6 h-6 flex items-center justify-center';
+mobileMenuButton.innerHTML = '<i class="ri-menu-line"></i>';
+const nav = document.querySelector('nav');
+const header = document.querySelector('header .flex');
+if (nav && header) {
+header.appendChild(mobileMenuButton);
+mobileMenuButton.addEventListener('click', function() {
+nav.classList.toggle('hidden');
+nav.classList.toggle('absolute');
+nav.classList.toggle('top-16');
+nav.classList.toggle('left-0');
+nav.classList.toggle('right-0');
+nav.classList.toggle('bg-white');
+nav.classList.toggle('shadow-lg');
+nav.classList.toggle('p-4');
+});
+}
+});
+</script>
+
+<script id="scroll-animations">
+document.addEventListener('DOMContentLoaded', function() {
+const observerOptions = {
+threshold: 0.1,
+rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver(function(entries) {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('animate-fade-in-up');
+entry.target.classList.remove('opacity-0');
+}
+});
+}, observerOptions);
+
+const elementsToAnimate = document.querySelectorAll('section h2, .grid > div, article');
+elementsToAnimate.forEach(el => {
+if (!el.classList.contains('animate-fade-in-up') && !el.classList.contains('animate-fade-in-left') && !el.classList.contains('animate-fade-in-right')) {
+el.classList.add('opacity-0');
+observer.observe(el);
+}
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'PepI2EiwoYaKPM1Vv9Kkug';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
